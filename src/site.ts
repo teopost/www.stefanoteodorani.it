@@ -16,6 +16,5 @@ export const SITE = {
     { label: 'Instagram', href: 'https://www.instagram.com/teopost' },
     { label: 'Twitter', href: 'https://twitter.com/teopost' },
     { label: 'Facebook', href: 'https://www.facebook.com/steodorani' },
-    { label: 'My Dog', href: 'http://teopost.github.io/ulisse' },
   ],
 };
