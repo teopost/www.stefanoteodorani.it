@@ -7,7 +7,7 @@ categories: [work]
 tags: [ai]
 ---
 
-Caro visitatore, se sei capitato qui, dev'essere per qualche strano miracolo dei motori di ricerca. Ti avviso subito: probabilmente non troverai niente di interessante. I miei vecchi articoli li ho spostati tutti nella cartella, [pre-ai](/pre-ai/).
+Caro visitatore, se sei capitato qui, dev'essere per qualche strano miracolo dei motori di ricerca. Ti avviso subito: probabilmente non troverai niente di interessante. I miei vecchi articoli li ho spostati tutti nella cartella [pre-ai](/pre-ai/).
 
 Sono 32, scritti tra il 2016 e il 2020. Parlano di Oracle, Linux, DB2, Raspberry e di tutte quelle cose che, in quegli anni, riuscivano a rubarmi intere serate.
 
