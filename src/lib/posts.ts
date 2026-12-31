@@ -30,11 +30,6 @@ export const ARCHIVE = { slug: 'pre-ai', title: 'Pre AI', before: new Date('2022
 type Post = CollectionEntry<'blog'>;
 export const isArchived = (post: Post) => post.data.date < ARCHIVE.before;
 
-export function archiveSummary(posts: Post[]) {
-  const years = posts.map((p) => p.data.date.getUTCFullYear());
-  return `Articoli scritti tra il ${Math.min(...years)} e il ${Math.max(...years)}, prima dell'arrivo dell'AI generativa.`;
-}
-
 /** Dimensione del testo in byte. */
 export const postSize = (post: Post) => new TextEncoder().encode(post.body ?? '').length;
 

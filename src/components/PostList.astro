@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { Image } from 'astro:assets';
-import { archiveSummary, ARCHIVE, hasSearch, postSize, postUrl } from '../lib/posts';
+import { ARCHIVE, hasSearch, postSize, postUrl } from '../lib/posts';
 import LsColumns from './LsColumns.astro';
 import FormattedDate from './Date.astro';
 interface Props {
@@ -23,7 +23,6 @@ const rows = [
     <li>
       <LsColumns mode="drwxr-xr-x" size={archive.reduce((n, p) => n + postSize(p), 0)} date={archive[0].data.date} />
       <h2><a href={`/${ARCHIVE.slug}/`}><span class="title">{ARCHIVE.title}</span><span class="node dir" aria-hidden="true">{ARCHIVE.slug}</span></a></h2>
-      <p>{archiveSummary(archive)}</p>
       <p class="muted">{archive.length} articoli</p>
     </li>
   )}
