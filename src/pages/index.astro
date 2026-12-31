@@ -8,7 +8,7 @@ const all = await getPosts();
 ---
 <Base>
   <h1 class="visually-hidden">{SITE.title}: articoli</h1>
-  <Prompt command="ls -lt --group-directories-first" />
+  <Prompt command="ls -lt" />
   <p class="search-status" role="status"></p>
   <PostList posts={all.filter((p) => !isArchived(p))} archive={all.filter(isArchived)} />
 </Base>
