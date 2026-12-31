@@ -1,0 +1,23 @@
+---
+// Selettore di prova: compare solo con `npm run dev`, mai nel sito pubblicato.
+import { SITE, THEMES } from '../site';
+---
+<label class="switcher">Tema
+  <select id="tema">
+    {THEMES.map((t) => <option value={t} selected={t === SITE.theme}>{t}</option>)}
+  </select>
+</label>
+<script is:inline>
+  {
+    const select = document.getElementById('tema');
+    select.value = document.documentElement.dataset.theme;
+    select.addEventListener('change', () => {
+      document.documentElement.dataset.theme = select.value;
+      localStorage.setItem('tema', select.value);
+    });
+  }
+</script>
+<style>
+  .switcher { position: fixed; right: 1rem; bottom: 1rem; z-index: 10; padding: 0.5rem 0.75rem; background: var(--bg); color: var(--text); border: 1px solid var(--muted); font: 0.9375rem system-ui, sans-serif; }
+  select { font: inherit; margin-left: 0.4rem; }
+</style>

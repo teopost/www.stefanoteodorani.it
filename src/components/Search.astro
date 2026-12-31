@@ -1,0 +1,88 @@
+---
+// Ricerca nella testata. Nella home filtra l'elenco mentre si scrive;
+// dalle altre pagine porta alla home con i risultati (/?q=...).
+---
+<form class="search" action="/" role="search">
+  <label for="q">$ grep -i</label>
+  <input id="q" name="q" type="search" placeholder="cerca negli articoli" autocomplete="off" autocapitalize="off" spellcheck="false" />
+</form>
+<script>
+  type Entry = { url: string; head: string; text: string };
+  const form = document.querySelector<HTMLFormElement>('.search')!;
+  const input = form.querySelector('input')!;
+  const status = document.querySelector<HTMLElement>('.search-status');
+
+  // Minuscole e senza accenti, mantenendo la lunghezza per ritrovare la posizione.
+  const fold = (s: string) => s.replace(/[^\x00-\x7f]/g, (c) => c.normalize('NFD')[0]).toLowerCase();
+
+  document.addEventListener('keydown', (e) => {
+    const t = e.target as HTMLElement;
+    if (e.key === '/' && !e.metaKey && !e.ctrlKey && !t.closest('input, textarea, select')) {
+      e.preventDefault();
+      input.focus();
+    }
+  });
+
+  if (status) {
+    const items = new Map(
+      [...document.querySelectorAll<HTMLElement>('.posts > li')].map((li) => [
+        new URL(li.querySelector<HTMLAnchorElement>('h2 a')!.href).pathname, li,
+      ]),
+    );
+    let index: Promise<Entry[]> | undefined;
+    const load = () => (index ??= fetch('/search.json').then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.json();
+    }));
+
+    const excerpt = (text: string, terms: string[]) => {
+      const folded = fold(text);
+      const hit = terms.map((t) => ({ at: folded.indexOf(t), len: t.length })).find((h) => h.at >= 0);
+      if (!hit) return null;
+      const start = Math.max(0, hit.at - 40);
+      const end = Math.min(text.length, hit.at + hit.len + 70);
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(hit.at, hit.at + hit.len);
+      const div = document.createElement('div');
+      div.className = 'match';
+      div.append((start ? '…' : '') + text.slice(start, hit.at), mark, text.slice(hit.at + hit.len, end) + (end < text.length ? '…' : ''));
+      return div;
+    };
+
+    const search = async () => {
+      const query = input.value.trim();
+      const url = new URL(location.href);
+      if (query) url.searchParams.set('q', query); else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+
+      let entries: Entry[] = [];
+      if (query) {
+        try { entries = await load(); } catch {
+          index = undefined;
+          status.textContent = 'La ricerca non è disponibile. Riprova tra poco.';
+          return;
+        }
+        if (input.value.trim() !== query) return; // nel frattempo si è scritto altro
+      }
+      document.querySelectorAll('.match').forEach((m) => m.remove());
+      const terms = fold(query).split(/\s+/).filter(Boolean);
+      const found = new Map(
+        entries.filter((e) => { const all = fold(`${e.head} ${e.text}`); return terms.every((t) => all.includes(t)); })
+          .map((e) => [e.url, e]),
+      );
+      for (const [path, li] of items) {
+        const entry = found.get(decodeURI(path));
+        li.hidden = query ? !entry : 'archived' in li.dataset;
+        const match = entry && excerpt(entry.text, terms);
+        if (match) li.append(match);
+      }
+      status.textContent = !query ? '' : found.size === 0 ? `Nessun articolo contiene "${query}".`
+        : found.size === 1 ? '1 articolo trovato' : `${found.size} articoli trovati`;
+    };
+
+    input.addEventListener('input', search);
+    form.addEventListener('submit', (e) => { e.preventDefault(); search(); });
+    input.value = new URLSearchParams(location.search).get('q') ?? '';
+    if (input.value) search();
+  }
+</script>

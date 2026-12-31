@@ -1,0 +1,7 @@
+---
+// Riga di comando decorativa, visibile solo nel tema bash.
+import { SITE } from '../site';
+interface Props { cwd?: string; command: string }
+const { cwd = '~/blog', command } = Astro.props;
+---
+<p class="prompt" aria-hidden="true"><b>{SITE.user}@blog</b>:<i>{cwd}</i>$ {command}</p>

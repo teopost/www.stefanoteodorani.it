@@ -1,0 +1,15 @@
+---
+// Colonne di `ls -l`, visibili solo nel tema bash.
+import { SITE } from '../site';
+interface Props { mode: string; group?: string; size: number; date: Date }
+const { mode, group = 'blog', size, date } = Astro.props;
+const month = date.toLocaleDateString('it-IT', { month: 'short', timeZone: 'UTC' });
+const day = String(date.getUTCDate()).padStart(2, ' ');
+---
+<div class="ls" aria-hidden="true">
+  <span>{mode}</span>
+  <span>{SITE.user}</span>
+  <span>{group}</span>
+  <span class="size">{size}</span>
+  <span class="when">{`${day} ${month} ${date.getUTCFullYear()}`}</span>
+</div>

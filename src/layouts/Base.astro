@@ -1,0 +1,51 @@
+---
+import '../styles/global.css';
+import '../styles/themes.css';
+import { SITE, THEMES } from '../site';
+import { hasSearch } from '../lib/posts';
+import Search from '../components/Search.astro';
+import ThemeSwitcher from '../components/ThemeSwitcher.astro';
+interface Props { title?: string; description?: string; type?: 'website' | 'article' }
+const { title, description = SITE.description, type = 'website' } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE.title}` : SITE.title;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang={SITE.lang} data-theme={SITE.theme}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/index.xml" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title ?? SITE.title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {import.meta.env.DEV && (
+      <script is:inline define:vars={{ THEMES }}>
+        const t = new URLSearchParams(location.search).get('tema') ?? localStorage.getItem('tema');
+        if (THEMES.includes(t)) {
+          document.documentElement.dataset.theme = t;
+          localStorage.setItem('tema', t);
+        }
+      </script>
+    )}
+  </head>
+  <body>
+    <a class="skip" href="#contenuto">Vai al contenuto</a>
+    <header class="site">
+      <a class="name" href="/">{SITE.title}</a>
+      <nav aria-label="Principale"><a href="/tags/">Tag</a><a href="/categories/">Categorie</a><a href="/index.xml">RSS</a></nav>
+      {hasSearch && <Search />}
+    </header>
+    <main id="contenuto"><slot /></main>
+    <footer class="site">
+      <ul class="tags">{SITE.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    </footer>
+    {import.meta.env.DEV && <ThemeSwitcher />}
+  </body>
+</html>

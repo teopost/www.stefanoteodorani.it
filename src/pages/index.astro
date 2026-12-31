@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Prompt from '../components/Prompt.astro';
+import PostList from '../components/PostList.astro';
+import { getPosts, isArchived } from '../lib/posts';
+import { SITE } from '../site';
+const all = await getPosts();
+---
+<Base>
+  <h1 class="visually-hidden">{SITE.title}: articoli</h1>
+  <Prompt command="ls -lt --group-directories-first" />
+  <p class="search-status" role="status"></p>
+  <PostList posts={all.filter((p) => !isArchived(p))} archive={all.filter(isArchived)} />
+</Base>

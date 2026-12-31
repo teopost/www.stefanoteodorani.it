@@ -1,0 +1,10 @@
+---
+import { tagSlug, TAXONOMIES, type Taxonomy } from '../lib/posts';
+interface Props { tags: string[]; kind?: Taxonomy }
+const { tags, kind = 'tags' } = Astro.props;
+---
+{tags.length > 0 && (
+  <ul class="tags" aria-label={TAXONOMIES[kind]}>
+    {tags.map((tag) => <li><a href={`/${kind}/${tagSlug(tag)}/`}>{tag}</a></li>)}
+  </ul>
+)}

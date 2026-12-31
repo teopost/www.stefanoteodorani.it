@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Prompt from '../components/Prompt.astro';
+import PostList from '../components/PostList.astro';
+import { archiveSummary, ARCHIVE, getPosts, isArchived } from '../lib/posts';
+const posts = (await getPosts()).filter(isArchived);
+---
+<Base title={ARCHIVE.title} description={archiveSummary(posts)}>
+  <Prompt cwd={`~/blog/${ARCHIVE.slug}`} command="ls -lt" />
+  <h1>{ARCHIVE.title}</h1>
+  <p>{archiveSummary(posts)}</p>
+  <PostList posts={posts} />
+  <p class="up"><a href="/">cd ..</a></p>
+</Base>

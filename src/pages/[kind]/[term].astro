@@ -1,0 +1,25 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Prompt from '../../components/Prompt.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts, tagSlug, TAXONOMIES, type Taxonomy } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return (Object.keys(TAXONOMIES) as Taxonomy[]).flatMap((kind) => {
+    const terms = new Map(posts.flatMap((p) => p.data[kind]).map((t) => [tagSlug(t), t]));
+    return [...terms].map(([slug, name]) => ({
+      params: { kind, term: slug },
+      props: { kind, slug, name, posts: posts.filter((p) => p.data[kind].some((t) => tagSlug(t) === slug)) },
+    }));
+  });
+}
+interface Props { kind: Taxonomy; slug: string; name: string; posts: CollectionEntry<'blog'>[] }
+const { kind, slug, name, posts } = Astro.props;
+---
+<Base title={name} description={`Articoli: ${name}`}>
+  <Prompt command={`ls -lt ${kind}/${slug}`} />
+  <h1>{name}</h1>
+  <PostList posts={posts} />
+</Base>
