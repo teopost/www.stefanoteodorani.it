@@ -38,7 +38,7 @@ C'è [lo script per mandare mail da Oracle](/2017/05/27/oracle-mail-spooler/), n
 
 La soluzione, in quegli articoli, occupa quasi sempre poche righe, ma quello che non si vede sono i tentativi sbagliati, le ricerche, le prove e le imprecazioni che ci sono volute per arrivarci.
 
-Èd è proprio durante quel percorso che ho imparato qualcosa.
+Ed è proprio durante quel percorso che ho imparato qualcosa.
 
 ## Come usare questa cartella
 
