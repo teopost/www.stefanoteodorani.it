@@ -1,6 +1,7 @@
 ---
 title: "README"
 slug: README
+pinned: true
 description: "Perché i miei vecchi articoli stanno in una cartella chiamata pre-ai, e perché non li ho cancellati."
 date: 2026-12-31
 categories: [work]

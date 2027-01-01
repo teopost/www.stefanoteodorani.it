@@ -12,6 +12,8 @@ const blog = defineCollection({
     banner: image().optional(),
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
+    // In evidenza: nella home sta prima degli altri articoli, qualunque sia la data.
+    pinned: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),
 });

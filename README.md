@@ -28,7 +28,7 @@ draft: true
 Testo.
 ```
 
-`categories`, `tags` e `banner` sono facoltativi. Togli `draft: true` per pubblicarlo.
+`categories`, `tags` e `banner` sono facoltativi. Con `pinned: true` un articolo resta in cima alla home, subito dopo le directory. Togli `draft: true` per pubblicarlo.
 
 Gli articoli precedenti al 30 novembre 2022 finiscono da soli nell'archivio `/pre-ai/` (data in `src/lib/posts.ts`).
 
