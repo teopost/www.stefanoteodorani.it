@@ -57,3 +57,5 @@ Sono previsioni, non fatti, e arrivano da una persona che ha un interesse dirett
 Il problema, del resto, lo solleva lui stesso: quando un laboratorio limita l'accesso ai propri modelli, scrive, è difficile distinguere le ragioni di sicurezza dagli interessi commerciali. Vale anche per chi legge il suo articolo.
 
 Queste previsioni hanno però un pregio raro: una scadenza. Molte sono abbastanza precise da poter essere controllate. Basta aspettare dodici mesi.
+
+**Fonte:** Mustafa Suleyman, [articolo su X del 29 dicembre 2026](https://x.com/mustafasuleyman/status/2137942334503370810) (in inglese).
