@@ -1,5 +1,5 @@
 ---
-title: "Sviluppare software nell'era dell'AI: il programmatore non è più quello che scrive codice"
+title: "Sviluppare software nell'era dell'AI"
 description: "L'esperienza di Andreas Kling con Ladybird: agenti AI, piccoli team e un mestiere che si ridefinisce."
 date: 2027-01-01
 categories: [work]
