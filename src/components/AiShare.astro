@@ -9,8 +9,8 @@ const about = (await getPosts()).find(({ id }) => id === 'quanta-ai-in-questo-bl
 ---
 <div class="ai-share">
   <p>
-    <span class="bar" aria-hidden="true">[{'#'.repeat(filled)}{'-'.repeat(20 - filled)}]</span>
     <span>Contributo dell'AI: {value}%</span>
+    <span class="bar" aria-hidden="true">[{'#'.repeat(filled)}{'-'.repeat(20 - filled)}]</span>
     {about && <a href={postUrl(about)}>Cosa significa?</a>}
   </p>
 </div>
