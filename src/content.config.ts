@@ -3,7 +3,13 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const blog = defineCollection({
-  loader: glob({ pattern: '**/[^_]*.md', base: './src/content/blog' }),
+  loader: glob({
+    pattern: '**/[^_]*.md',
+    base: './src/content/blog',
+    // La cartella pre-ai serve solo a tenere in ordine i file: non entra nell'indirizzo.
+    generateId: ({ entry, data }) =>
+      typeof data.slug === 'string' ? data.slug : entry.replace(/^pre-ai\//, '').replace(/(\/index)?\.md$/, ''),
+  }),
   schema: ({ image }) => z.object({
     title: z.string(),
     description: z.string(),
