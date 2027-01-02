@@ -1,5 +1,5 @@
 ---
-title: "Quanta AI c'è in questo articolo?"
+title: "Quanta AI c'è in questo blog?"
 description: "Cosa significa la percentuale in fondo agli articoli, e con quale criterio la calcolo."
 date: 2027-01-02
 ai: 85

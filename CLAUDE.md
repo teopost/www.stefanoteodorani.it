@@ -4,7 +4,7 @@ Comandi, struttura e front matter degli articoli sono nel `README.md`.
 
 ## Articoli scritti con l'AI
 
-Ogni articolo nuovo dichiara nel campo `ai` il contributo dell'AI, da 0 a 100. Il criterio pubblico è in `src/content/blog/quanta-ai-in-questo-articolo/index.md`: se cambia lì, aggiorna anche questo file, e viceversa.
+Ogni articolo nuovo dichiara nel campo `ai` il contributo dell'AI, da 0 a 100. Il criterio pubblico è in `src/content/blog/quanta-ai-in-questo-blog/index.md`: se cambia lì, aggiorna anche questo file, e viceversa.
 
 ### Bozza e revisione in commit separati
 

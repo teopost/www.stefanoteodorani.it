@@ -5,7 +5,7 @@ interface Props { value: number }
 const { value } = Astro.props;
 const filled = Math.round(value / 5);
 // Il link compare solo quando l'articolo che spiega il criterio è pubblicato (in sviluppo anche da bozza).
-const about = (await getPosts()).find(({ id }) => id === 'quanta-ai-in-questo-articolo');
+const about = (await getPosts()).find(({ id }) => id === 'quanta-ai-in-questo-blog');
 ---
 <div class="ai-share">
   <p>

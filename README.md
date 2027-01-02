@@ -29,7 +29,7 @@ draft: true
 Testo.
 ```
 
-`categories`, `tags`, `banner` e `ai` sono facoltativi. `ai` è il contributo dell'AI da 0 a 100, a tua stima (criterio in `src/content/blog/quanta-ai-in-questo-articolo/`): compare in fondo all'articolo. Nell'archivio vale 0 da solo. Con `pinned: true` un articolo resta in cima alla home, subito dopo le directory. Togli `draft: true` per pubblicarlo.
+`categories`, `tags`, `banner` e `ai` sono facoltativi. `ai` è il contributo dell'AI da 0 a 100, a tua stima (criterio in `src/content/blog/quanta-ai-in-questo-blog/`): compare in fondo all'articolo. Nell'archivio vale 0 da solo. Con `pinned: true` un articolo resta in cima alla home, subito dopo le directory. Togli `draft: true` per pubblicarlo.
 
 Gli articoli precedenti al 30 novembre 2022 finiscono da soli nell'archivio `/pre-ai/` (data in `src/lib/posts.ts`). I loro file stanno in `src/content/blog/pre-ai/`, che non compare nell'indirizzo.
 
