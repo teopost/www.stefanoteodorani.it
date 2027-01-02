@@ -5,7 +5,6 @@ date: 2027-01-02
 ai: 75
 categories: [work]
 tags: [ai]
-draft: true
 ---
 
 A fine dicembre Mustafa Suleyman, CEO di Microsoft AI, ha pubblicato su X quindici previsioni per il 2027. Si va dai robot umanoidi alle tasse sui token, passando per agenti che gestiscono aziende e un accordo mondiale per rallentare. Suleyman dirige uno dei laboratori che costruiscono questi sistemi, e si dice "profondamente scosso" da quello che vede.
