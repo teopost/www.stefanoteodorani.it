@@ -30,3 +30,9 @@ Per ogni fase: "io" (l'autore) vale 0, "insieme" metà del peso, "AI" tutto il p
 - Non dedurre mai dallo stile chi ha scritto un testo, né dalla riga `Co-Authored-By`, che è automatica.
 - Mostra il calcolo fase per fase prima di scrivere il valore. Se l'autore ne indica uno suo, vale quello.
 - Gli articoli in `src/content/blog/pre-ai/` valgono 0 in automatico: non aggiungere il campo.
+
+## Stile di scrittura degli articoli
+
+Le regole sono in `STILE.md`, che è anche pubblico all'indirizzo `/stile/`. Seguile per ogni articolo, e quando l'autore ne aggiunge o cambia una aggiorna quel file.
+
+@STILE.md

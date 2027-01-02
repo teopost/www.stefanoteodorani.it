@@ -1,0 +1,13 @@
+---
+// Mostra STILE.md, lo stesso file che l'agente AI legge prima di scrivere.
+import Base from '../layouts/Base.astro';
+import Prompt from '../components/Prompt.astro';
+import { Content } from '../../STILE.md';
+---
+<Base title="Stile degli articoli" description="Le istruzioni che l'agente AI segue quando scrive gli articoli di questo blog.">
+  <Prompt command="cat STILE.md" />
+  <article>
+    <div class="prose"><Content /></div>
+    <p class="up"><a href="/">cd ..</a></p>
+  </article>
+</Base>
