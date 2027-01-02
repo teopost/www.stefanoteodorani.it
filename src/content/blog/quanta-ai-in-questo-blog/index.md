@@ -2,7 +2,7 @@
 title: "Quanta AI c'è in questo blog?"
 description: "Cosa significa la percentuale in fondo agli articoli, e con quale criterio la calcolo."
 date: 2027-01-02
-ai: 85
+ai: 95
 categories: [work]
 tags: [ai]
 ---
@@ -49,7 +49,7 @@ revisione   io         0
 totale                70
 ```
 
-L'articolo che stai leggendo arriva invece a 85: l'idea è nata insieme (5), il criterio (20) e il testo (60) li ha proposti l'AI, la revisione è mia (0).
+L'articolo che stai leggendo arriva invece a 95: l'idea è nata insieme (5), il criterio (20) e il testo (60) li ha proposti l'AI, che ha fatto anche la revisione (10).
 
 ## Quanto è preciso?
 

@@ -2,7 +2,7 @@
 title: "Il 2027 secondo Mustafa Suleyman"
 description: "Il CEO di Microsoft AI ha pubblicato 15 previsioni sull'intelligenza artificiale. Lette insieme, raccontano un problema di verifiche."
 date: 2027-01-02
-ai: 75
+ai: 85
 categories: [work]
 tags: [ai]
 ---
