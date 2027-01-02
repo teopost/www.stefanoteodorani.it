@@ -27,6 +27,10 @@ Il processo è piuttosto semplice: continuo a consultare le mie fonti, come ho s
 
 Tutto sommato, quello che mi propongo di fare non è poi così diverso da ciò che molti autori di blog e siti web hanno sempre fatto e fanno tuttora. Leggere informazioni da fonti diverse, guardare video, raccogliere spunti, farne una sintesi e riproporre tutto ai lettori. La differenza è che oggi una parte di questo lavoro può farla una macchina, e in modo decisamente più efficiente.
 
+Le istruzioni che do all'agente, il cosiddetto prompt, sono di due tipi. Ogni volta gli passo la fonte e gli dico cosa vorrei approfondire. Poi ci sono le regole di stile, che valgono per tutti gli articoli: scrivere in modo naturale, ragionare sulla fonte invece di riassumerla, evitare le frasi a effetto, non inventare mie opinioni o esperienze.
+
+Le ho messe insieme un po' alla volta, correggendo le bozze che non mi convincevano. Se ti incuriosiscono, puoi leggere [il file completo](/stile/).
+
 ## La fotocopia della fotocopia
 
 C'è tuttavia un aspetto importante da tener presente quando si scelgono le fonti.
