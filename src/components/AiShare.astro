@@ -1,0 +1,16 @@
+---
+// Quanto l'AI ha contribuito all'articolo: un valore indicativo, deciso dall'autore.
+import { getPosts, postUrl } from '../lib/posts';
+interface Props { value: number }
+const { value } = Astro.props;
+const filled = Math.round(value / 5);
+// Il link compare solo quando l'articolo che spiega il criterio è pubblicato (in sviluppo anche da bozza).
+const about = (await getPosts()).find(({ id }) => id === 'quanta-ai-in-questo-articolo');
+---
+<div class="ai-share">
+  <p>
+    <span class="bar" aria-hidden="true">[{'#'.repeat(filled)}{'-'.repeat(20 - filled)}]</span>
+    <span>Contributo dell'AI: {value}%</span>
+    {about && <a href={postUrl(about)}>Cosa significa?</a>}
+  </p>
+</div>

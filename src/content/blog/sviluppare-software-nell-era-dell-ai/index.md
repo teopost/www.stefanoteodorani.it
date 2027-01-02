@@ -2,6 +2,7 @@
 title: "Sviluppare software nell'era dell'AI"
 description: "L'esperienza di Andreas Kling con Ladybird: agenti AI, piccoli team e un mestiere che si ridefinisce."
 date: 2027-01-01
+ai: 70
 categories: [work]
 tags: [ai, opensource]
 ---

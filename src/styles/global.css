@@ -69,6 +69,9 @@ pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); line-heigh
 .notice > :first-child { margin-top: 0; }
 .notice > :last-child { margin-bottom: 0; }
 article footer { margin-top: 3rem; }
+.ai-share { margin-bottom: 1.5rem; }
+.ai-share p { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; color: var(--muted); font-size: 0.9375rem; }
+.ai-share .bar { font-family: ui-monospace, monospace; color: var(--accent); white-space: nowrap; }
 article footer .tags { margin-top: 0.5rem; }
 footer.site { margin-top: 5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
 footer.site .tags { margin-top: 0; }

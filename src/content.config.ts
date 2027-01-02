@@ -21,6 +21,8 @@ const blog = defineCollection({
     // In evidenza: nella home sta prima degli altri articoli, qualunque sia la data.
     pinned: z.boolean().default(false),
     draft: z.boolean().default(false),
+    // Contributo dell'AI in percentuale, a stima dell'autore. Se manca non si mostra.
+    ai: z.number().int().min(0).max(100).optional(),
   }),
 });
 
