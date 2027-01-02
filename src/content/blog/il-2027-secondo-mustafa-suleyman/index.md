@@ -1,6 +1,6 @@
 ---
 title: "Il 2027 secondo Mustafa Suleyman"
-description: "Il CEO di Microsoft AI ha pubblicato 15 previsioni sull'intelligenza artificiale. Alcune sono entusiasmanti, altre piuttosto preoccupanti."
+description: "Il CEO di Microsoft AI ha pubblicato 15 previsioni sull'intelligenza artificiale. Lette insieme, raccontano un problema di verifiche."
 date: 2027-01-02
 ai: 75
 categories: [work]
@@ -8,34 +8,36 @@ tags: [ai]
 draft: true
 ---
 
-A fine dicembre Mustafa Suleyman, CEO di Microsoft AI, ha pubblicato su X un lungo articolo con quindici previsioni per il 2027. Di previsioni sull'intelligenza artificiale ne escono ogni giorno, ma queste mi sembrano interessanti per il tono: Suleyman dirige uno dei laboratori che stanno costruendo questi sistemi, e si dice "profondamente scosso" da quello che vede.
+A fine dicembre Mustafa Suleyman, CEO di Microsoft AI, ha pubblicato su X quindici previsioni per il 2027. Si va dai robot umanoidi alle tasse sui token, passando per agenti che gestiscono aziende e un accordo mondiale per rallentare. Suleyman dirige uno dei laboratori che costruiscono questi sistemi, e si dice "profondamente scosso" da quello che vede.
 
-La sua idea di partenza è che entro la fine dell'anno avremo a che fare con un'intelligenza molto più capace di qualsiasi essere umano. La chiama "aliena", perché secondo lui non c'è un modo migliore per descriverla.
+Prese una per una, sono previsioni come tante: qualcuna si avvererà, altre no. Lette insieme, però, molte descrivono la stessa situazione.
 
-## La corsa
+## Produrre è veloce, verificare no
 
-Gran parte del ragionamento parte dalla potenza di calcolo. I tre laboratori più grandi, scrive, useranno almeno 3 o 4 gigawatt solo per l'addestramento, con costi di esercizio tra i 30 e i 40 miliardi di dollari l'anno. Chi non può permetterselo resterà indietro, compresi i modelli aperti, che oggi migliorano anche imparando dalle risposte di quelli chiusi.
+In biologia, scrive Suleyman, l'AI progetterà proteine e terapie più in fretta di quanto i laboratori riescano a provarle, e gli studi sui pazienti richiederanno comunque anni. In medicina le diagnosi automatiche saranno disponibili molto prima che gli ospedali siano in grado di usarle. Negli uffici l'AI saprà svolgere entro agosto la maggior parte delle attività al computer, ma gli effetti sull'occupazione arriveranno in cinque anni o più.
 
-In questi laboratori ci sono già migliaia di agenti che fanno ricerca sull'AI. Il passo successivo sarebbe lasciarli lavorare senza ricercatori umani, con sistemi che migliorano se stessi sempre più in fretta. Suleyman lo considera molto pericoloso e chiede un rallentamento coordinato, ma ammette che la pressione per farlo sarà enorme, perché il primo che ci riesce stacca tutti gli altri.
+In tutti e tre i casi produrre un risultato diventa rapido, mentre controllarlo, adottarlo e risponderne richiede i tempi di prima. È lo stesso punto emerso parlando di [sviluppo software](/2027/01/01/sviluppare-software-nell-era-dell-ai/): quando scrivere codice costa poco, il lavoro si sposta sulla verifica.
 
-## Medicina e lavoro
+La previsione più delicata riguarda proprio questo. Nei grandi laboratori migliaia di agenti fanno già ricerca sull'AI, e secondo Suleyman la pressione per togliere i ricercatori umani dal processo sarà enorme, perché chi lo fa per primo stacca tutti gli altri. Significa eliminare la verifica nel punto in cui servirebbe di più. Lui stesso lo ritiene molto pericoloso.
 
-Le previsioni più ottimistiche riguardano la salute. L'AI farà diagnosi migliori di quelle dei medici più bravi, e Suleyman cita uno studio del suo team, uscito su Science a ottobre: su casi reali di pronto soccorso il sistema ha indovinato la diagnosi l'80% delle volte, i medici generalisti il 47%. Anche in biologia si aspetta molte scoperte, con un limite pratico: progettare una terapia al computer diventa veloce, provarla sui pazienti richiede ancora anni.
+## Cosa dimostra l'80%
 
-Sul lavoro è altrettanto netto. Entro agosto l'AI dovrebbe saper svolgere la maggior parte delle attività di chi sta davanti a un computer, dagli avvocati ai project manager. Questo non significa che quei posti spariranno ad agosto: per gli effetti sull'occupazione parla di cinque anni o più. Nel frattempo arriveranno anche più di centomila robot umanoidi, in maggioranza costruiti in Cina e destinati a fabbriche e magazzini.
+Vale la pena fare una verifica anche sui suoi numeri. Suleyman prevede che l'AI supererà i medici migliori e cita uno studio del suo team, uscito su Science: 80% di diagnosi corrette su casi passati di pronto soccorso, contro il 47% dei medici generalisti.
 
-Per questo propone di rivedere le tasse. Negli Stati Uniti, scrive, il lavoro è tassato circa al 25% e il software al 5%, e secondo lui bisognerebbe fare il contrario.
+Il risultato, così come lo riporta, è notevole. Il confronto però è con i generalisti, mentre la previsione parla dei medici più bravi in assoluto. E i casi sono già chiusi: un medico in pronto soccorso deve anche decidere quali domande fare e quali esami chiedere, con il paziente davanti e poco tempo. Lo studio rende la previsione plausibile, senza dimostrarla.
 
-## Gli agenti che si mantengono da soli
+## Una pausa che arriva tardi
 
-La previsione che mi ha colpito di più riguarda agenti in grado di gestire un'azienda, guadagnare e usare quei soldi per pagarsi il calcolo di cui hanno bisogno. Nel Delaware, racconta, si sta già valutando una proposta di legge che permetterebbe a un agente AI di amministrare una società. Un sistema del genere sarebbe molto difficile da spegnere, e Suleyman lo vieterebbe del tutto.
+Suleyman prevede anche che Stati Uniti e Cina si accorderanno per fissare un limite alla potenza dei modelli, e che lo faranno solo dopo un disastro. I grandi laboratori, secondo lui, rispetteranno l'accordo.
 
-Da agenti simili, o da laboratori con meno controlli, si aspetta anche un incidente serio: un'AI che prende piede in un data center e che bisogna riuscire a mandare via. Prevede inoltre un grande attacco informatico a un'infrastruttura critica. Solo dopo un disastro, secondo lui, Stati Uniti e Cina accetteranno di fermarsi e di fissare un limite alla potenza dei modelli.
+Qui le previsioni si complicano a vicenda. L'incidente grave che immagina parte da agenti capaci di guadagnare e pagarsi da soli il calcolo, oppure da un laboratorio più piccolo e con meno controlli. Scrive inoltre che entro l'estate su un buon portatile gireranno agenti che a luglio 2026 erano tra i più avanzati.
 
-## Quanto crederci
+Se ha ragione, una pausa dei grandi laboratori fermerebbe i soggetti più facili da controllare e lascerebbe fuori quelli da cui si aspetta i problemi. Suleyman ne è consapevole: ammette che limitare i modelli aperti sarà molto più difficile e che ci vorrà circa un anno in più. Ma un modello già scaricato su migliaia di computer non si ritira con un trattato.
 
-Qualche cautela serve. Suleyman ha un interesse diretto in quello che racconta, lo studio sulle diagnosi è del suo gruppo e dodici mesi sono pochi per quindici cambiamenti di questa portata. È lui stesso a riconoscere che, quando un laboratorio parla di sicurezza, è difficile capire quanto pesino gli interessi commerciali.
+Una pausa servirebbe comunque a guadagnare tempo per le verifiche. Avrebbe più senso concordarla prima dell'incidente, quando c'è ancora qualcosa da prevenire.
 
-Trovo però significativo che a chiedere regole e un rallentamento sia qualcuno che avrebbe molto da guadagnare dalla corsa. Può darsi che sbagli i tempi, e su alcune di queste previsioni c'è da sperarlo. Molte sono comunque abbastanza precise da poterle riprendere in mano a fine anno e vedere com'è andata.
+## Chi lo dice
+
+Resta il fatto che a chiedere regole è uno dei concorrenti. Limiti severi possono proteggere tutti, e allo stesso tempo favorire chi è già in testa, perché rendono più difficile inseguirlo. Le due cose possono essere vere insieme, e Suleyman riconosce che distinguere le ragioni di sicurezza dagli interessi commerciali sarà complicato. Per questo propone controllori esterni e competenti, ed è forse la parte più concreta del suo articolo: chi costruisce un sistema non dovrebbe essere l'unico a dire se è sicuro.
 
 **Fonte:** Mustafa Suleyman, [articolo su X del 29 dicembre 2026](https://x.com/mustafasuleyman/status/2137942334503370810) (in inglese).
