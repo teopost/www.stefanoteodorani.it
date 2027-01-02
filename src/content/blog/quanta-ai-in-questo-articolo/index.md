@@ -5,7 +5,6 @@ date: 2027-01-02
 ai: 85
 categories: [work]
 tags: [ai]
-draft: true
 ---
 
 In fondo a ogni articolo di questo blog c'è una barra con una percentuale: il contributo dell'intelligenza artificiale. Qui spiego da dove arriva quel numero.
